@@ -1,6 +1,6 @@
 {
   "base": "2026-11-20",
-  "asOf": "2026-12-10",
+  "asOf": "2026-12-11",
   "inception": "2026-11-21",
   "ledger": [
     {
@@ -242,6 +242,21 @@
         "^IXIC": 23334.33984
       },
       "hkdPerUSD": 7.82706
+    },
+    {
+      "date": "2026-12-11",
+      "nav": 100000,
+      "rebased": {
+        "BTC-USD": 79.815066,
+        "^HSI": 99.303238,
+        "^IXIC": 104.28969
+      },
+      "levels": {
+        "BTC-USD": 46930.44531,
+        "^HSI": 22227.41016,
+        "^IXIC": 23587.96094
+      },
+      "hkdPerUSD": 7.833
     }
   ],
   "calendar": [
@@ -677,6 +692,105 @@
         "classification": "极度恐惧"
       },
       "publishedAt": "2026-12-05T08:59:08+00:00"
+    },
+    {
+      "date": "2026-12-12",
+      "periodEnd": "2026-12-11",
+      "title": "市场基准与组合进展",
+      "lines": [
+        "截至 2026-12-11 的一周，按美元价格计算，比特币 +3.47%，恒生指数 -0.19%，纳斯达克综合指数 -2.48%。",
+        "2026-12-12 的比特币恐惧与贪婪指数为 7/100（极度恐惧），比上期-2分。",
+        "七交易日均价档位变化：Hyperliquid由高于首档转为达到首档、英伟达由达到首档转为达到二档。",
+        "模拟组合期末净值 100,000.00 美元，本期公开记录 0 条。",
+        "下周跟踪 2026-12-15 的STRK 投资人及早期贡献者解锁。"
+      ],
+      "reports": [],
+      "earlier": [],
+      "changes": {
+        "BTC-USD": 3.46608366958836,
+        "^HSI": -0.1885243369248446,
+        "^IXIC": -2.4758085895808746
+      },
+      "watch": {
+        "tencent": {
+          "name": "腾讯控股",
+          "average": 344.1429,
+          "tier": 0,
+          "first": 207.21,
+          "second": 177.85,
+          "date": "2026-12-11",
+          "currency": "HKD"
+        },
+        "qqq": {
+          "name": "纳斯达克 100 ETF",
+          "average": 649.6171,
+          "tier": 0,
+          "first": 499.32,
+          "second": 445.08,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "brkb": {
+          "name": "伯克希尔哈撒韦",
+          "average": 572.26,
+          "tier": 0,
+          "first": 435.49,
+          "second": 415.7,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "hype": {
+          "name": "Hyperliquid",
+          "average": 60.4429,
+          "tier": 1,
+          "first": 64,
+          "second": 54,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "nvda": {
+          "name": "英伟达",
+          "average": 133.7186,
+          "tier": 2,
+          "first": 245.9,
+          "second": 143.4,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "crcl": {
+          "name": "Circle Internet Group",
+          "average": 45.8629,
+          "tier": 0,
+          "first": 13.43,
+          "second": 11.11,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "aapl": {
+          "name": "苹果",
+          "average": 346.94,
+          "tier": 0,
+          "first": 178.76,
+          "second": 164.84,
+          "date": "2026-12-11",
+          "currency": "USD"
+        },
+        "goog": {
+          "name": "Alphabet",
+          "average": 277.8943,
+          "tier": 0,
+          "first": 139.64,
+          "second": 101.59,
+          "date": "2026-12-11",
+          "currency": "USD"
+        }
+      },
+      "sentiment": {
+        "date": "2026-12-12",
+        "score": 7,
+        "classification": "极度恐惧"
+      },
+      "publishedAt": "2026-12-12T15:34:24+00:00"
     }
   ]
 }
