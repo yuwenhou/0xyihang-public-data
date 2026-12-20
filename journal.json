@@ -1,6 +1,6 @@
 {
   "base": "2026-11-20",
-  "asOf": "2026-12-17",
+  "asOf": "2026-12-18",
   "inception": "2026-11-21",
   "ledger": [
     {
@@ -317,6 +317,21 @@
         "^IXIC": 24420.17969
       },
       "hkdPerUSD": 7.83399
+    },
+    {
+      "date": "2026-12-18",
+      "nav": 100000,
+      "rebased": {
+        "BTC-USD": 77.727246,
+        "^HSI": 98.301871,
+        "^IXIC": 110.03836
+      },
+      "levels": {
+        "BTC-USD": 45702.82812,
+        "^HSI": 22006.64062,
+        "^IXIC": 24888.17969
+      },
+      "hkdPerUSD": 7.8342
     }
   ],
   "calendar": [
@@ -851,6 +866,96 @@
         "classification": "极度恐惧"
       },
       "publishedAt": "2026-12-12T15:34:24+00:00"
+    },
+    {
+      "date": "2026-12-19",
+      "periodEnd": "2026-12-18",
+      "title": "市场基准与组合进展",
+      "lines": [
+        "截至 2026-12-18 的一周，按美元价格计算，比特币 -2.62%，恒生指数 -1.01%，纳斯达克综合指数 +5.51%。",
+        "2026-12-19 的比特币恐惧与贪婪指数为 12/100（极度恐惧），比上期+5分。",
+        "七交易日均价档位变化：Hyperliquid本期缺少可比观察。",
+        "模拟组合期末净值 100,000.00 美元，本期公开记录 0 条。",
+        "下周跟踪 2026-12-23 的美国三季度 GDP 第三次估计、11 月个人收入与支出。"
+      ],
+      "reports": [],
+      "earlier": [],
+      "changes": {
+        "BTC-USD": -2.6158225845196115,
+        "^HSI": -1.008392820944437,
+        "^IXIC": 5.512213427201851
+      },
+      "watch": {
+        "tencent": {
+          "name": "腾讯控股",
+          "average": 345.5143,
+          "tier": 0,
+          "first": 207.21,
+          "second": 177.85,
+          "date": "2026-12-18",
+          "currency": "HKD"
+        },
+        "qqq": {
+          "name": "纳斯达克 100 ETF",
+          "average": 645.1043,
+          "tier": 0,
+          "first": 499.32,
+          "second": 445.08,
+          "date": "2026-12-18",
+          "currency": "USD"
+        },
+        "brkb": {
+          "name": "伯克希尔哈撒韦",
+          "average": 562.98,
+          "tier": 0,
+          "first": 435.49,
+          "second": 415.7,
+          "date": "2026-12-18",
+          "currency": "USD"
+        },
+        "nvda": {
+          "name": "英伟达",
+          "average": 128.3157,
+          "tier": 2,
+          "first": 245.9,
+          "second": 143.4,
+          "date": "2026-12-18",
+          "currency": "USD"
+        },
+        "crcl": {
+          "name": "Circle Internet Group",
+          "average": 43.6043,
+          "tier": 0,
+          "first": 13.43,
+          "second": 11.11,
+          "date": "2026-12-18",
+          "currency": "USD"
+        },
+        "aapl": {
+          "name": "苹果",
+          "average": 333.3557,
+          "tier": 0,
+          "first": 178.76,
+          "second": 164.84,
+          "date": "2026-12-18",
+          "currency": "USD"
+        },
+        "goog": {
+          "name": "Alphabet",
+          "average": 267.28,
+          "tier": 0,
+          "first": 139.64,
+          "second": 101.59,
+          "date": "2026-12-18",
+          "currency": "USD"
+        }
+      },
+      "sentiment": {
+        "date": "2026-12-19",
+        "score": 12,
+        "classification": "极度恐惧"
+      },
+      "publishedAt": "2026-12-20T06:14:22+00:00"
     }
   ]
 }
