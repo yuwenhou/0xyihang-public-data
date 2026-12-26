@@ -1016,6 +1016,105 @@
         "classification": "极度恐惧"
       },
       "publishedAt": "2026-12-20T06:14:22+00:00"
+    },
+    {
+      "date": "2026-12-26",
+      "periodEnd": "2026-12-25",
+      "title": "市场基准与组合进展",
+      "lines": [
+        "截至 2026-12-25 的一周，按美元价格计算，比特币 +9.09%，恒生指数 +3.11%，纳斯达克综合指数 +1.20%。",
+        "2026-12-26 的比特币恐惧与贪婪指数为 15/100（极度恐惧），比上期+3分。",
+        "七交易日均价档位变化：Hyperliquid新纳入监测。",
+        "模拟组合期末净值 100,000.00 美元，本期公开记录 0 条。",
+        "下周跟踪 2026-12-31 的美联储 12 月议息会议纪要。"
+      ],
+      "reports": [],
+      "earlier": [],
+      "changes": {
+        "BTC-USD": 9.087623133278466,
+        "^HSI": 3.1139036145462873,
+        "^IXIC": 1.201255804477963
+      },
+      "watch": {
+        "tencent": {
+          "name": "腾讯控股",
+          "average": 348.4,
+          "tier": 0,
+          "first": 207.21,
+          "second": 177.85,
+          "date": "2026-12-24",
+          "currency": "HKD"
+        },
+        "qqq": {
+          "name": "纳斯达克 100 ETF",
+          "average": 669.93,
+          "tier": 0,
+          "first": 499.32,
+          "second": 445.08,
+          "date": "2026-12-24",
+          "currency": "USD"
+        },
+        "brkb": {
+          "name": "伯克希尔哈撒韦",
+          "average": 576.59,
+          "tier": 0,
+          "first": 435.49,
+          "second": 415.7,
+          "date": "2026-12-24",
+          "currency": "USD"
+        },
+        "hype": {
+          "name": "Hyperliquid",
+          "average": 67.988,
+          "tier": 0,
+          "first": 64,
+          "second": 54,
+          "date": "2026-12-25",
+          "currency": "USD"
+        },
+        "nvda": {
+          "name": "英伟达",
+          "average": 137.3257,
+          "tier": 2,
+          "first": 245.9,
+          "second": 143.4,
+          "date": "2026-12-24",
+          "currency": "USD"
+        },
+        "crcl": {
+          "name": "Circle Internet Group",
+          "average": 45.5214,
+          "tier": 0,
+          "first": 13.43,
+          "second": 11.11,
+          "date": "2026-12-24",
+          "currency": "USD"
+        },
+        "aapl": {
+          "name": "苹果",
+          "average": 337.8157,
+          "tier": 0,
+          "first": 178.76,
+          "second": 164.84,
+          "date": "2026-12-24",
+          "currency": "USD"
+        },
+        "goog": {
+          "name": "Alphabet",
+          "average": 280.35,
+          "tier": 0,
+          "first": 139.64,
+          "second": 101.59,
+          "date": "2026-12-24",
+          "currency": "USD"
+        }
+      },
+      "sentiment": {
+        "date": "2026-12-26",
+        "score": 15,
+        "classification": "极度恐惧"
+      },
+      "publishedAt": "2026-12-26T07:13:22+00:00"
     }
   ]
 }
